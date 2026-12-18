@@ -1,0 +1,31 @@
+# Copyright 2026, Patrick Carey
+# SPDX-License-Identifier: BSL-1.0
+#
+# The RayNeo core: every file under src/ and include/, one per line. apply-to-monado.py copies exactly these into
+# Monado and refuses a tree whose src/ and include/ hold anything else.
+src/devices/rayneo_oss.c
+src/devices/rayneo_oss_proto.c
+src/devices/rayneo_oss_pose.c
+src/penguin_fusion.c
+src/penguin_fusion_glue.c
+src/penguin_selfzero.c
+src/penguin_compass.c
+src/penguin_gravity.c
+src/penguin_pose_level.c
+src/penguin_imu_log.c
+src/penguin_core_math.c
+src/penguin_pose_chain.c
+include/devices/rayneo_oss.h
+include/devices/rayneo_oss_proto.h
+include/devices/rayneo_oss_pose.h
+include/penguin_fusion.h
+include/penguin_fusion_glue.h
+include/penguin_selfzero.h
+include/penguin_compass.h
+include/penguin_gravity.h
+include/penguin_pose_level.h
+include/penguin_imu_log.h
+include/penguin_core_types.h
+include/penguin_core_math.h
+include/penguin_rayneo_host.h
+include/penguin_pose_chain.h
